@@ -1,0 +1,74 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    background-color: #efe1f3; 
+}
+h1{
+     font-style: oblique;
+     text-align: center;
+     padding: 10px;
+     margin-bottom: 10px;
+      color:rgb(77, 27, 100) ; 
+        background-color: rgb(202, 156, 216);
+
+}
+#signuppage{
+    width: 30vw;
+    height: 77vh;
+    margin: auto;
+    border: 2px solid rgb(163, 96, 184);
+    padding: 10px;
+    position: relative;
+    margin-top: 80px;
+    background-color: rgb(202, 156, 216);
+    border-radius: 30px;
+}
+#signuppage>.form-group{
+    display: flex;
+    flex-direction: column;
+    padding: 8px;
+    margin-top: 10px;
+     margin-left: 20px;
+    margin-right: 20px;
+    color:rgb(77, 27, 100) ; 
+      background-color: rgb(202, 156, 216);
+}
+button{
+    padding: 5px;
+    width: 100px;
+    height: 35px;
+    border-radius: 30px;
+    border: 1px solid rgb(74, 30, 92);
+    background-color:rgb(130, 35, 173) ;
+    text-align: center;
+    color: white;
+    margin: auto;
+    margin-top: 10px;
+   
+    display: block;
+    
+}
+#signuppage>.form-group>input{
+    margin-top: 3px;
+    border: none;
+    outline: none;
+    border-bottom: 1px solid rgb(79, 21, 105) ;
+    background-color: rgb(246, 216, 255);
+    padding-left: 30px;
+    display: block;
+      background-color: rgb(202, 156, 216);
+}
+#signuppage>.form-group>span{
+    color: brown;
+    margin-top: 2px;
+   font-size: 12px;
+   display: block;
+     background-color: rgb(202, 156, 216);
+}
+button:hover{
+    background-color: rgb(69, 0, 133);
+}
+label{
+      background-color: rgb(208, 164, 221);
+}
